@@ -1,0 +1,7 @@
+gerador
+gerador.exe
+main
+main.exe
+*.o
+screenshot*.png
+.vscode/
