@@ -1,7 +1,12 @@
 #ifndef LEITURA_H
 #define LEITURA_H
 
+#include <stddef.h>
 #include "entidades.h"
+
+void *alocar(size_t tamanho);
+
+char *proximo_campo(char **cursor);
 
 Assinatura *ler_assinaturas(const char *caminho);
 Usuario *ler_usuarios(const char *caminho);

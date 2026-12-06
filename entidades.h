@@ -3,7 +3,7 @@
 
 typedef struct Assinatura {
   int id;
-  float valor;
+  double valor;
   char metodo_pagamento[50];
   char vencimento[20];
   char tipo[30];
@@ -15,7 +15,7 @@ typedef struct Usuario {
   char nome[100];
   char email[100];
   char cpf[20];
-  int id_assinatura; /* FK  */
+  int id_assinatura;
   struct Usuario *prox;
 } Usuario;
 
@@ -32,21 +32,21 @@ typedef struct Midia {
 } Midia;
 
 typedef struct Filme {
-  int id_midia; /* FK  */
-  float bilheteria;
+  int id_midia;
+  double bilheteria;
   struct Filme *prox;
 } Filme;
 
 typedef struct Serie {
-  int id_midia; /* FK  */
+  int id_midia;
   int numero_episodios;
   int numero_temporadas;
   struct Serie *prox;
 } Serie;
 
 typedef struct MidiaConsumida {
-  int id_usuario; /* FK  */
-  int id_midia;   /* FK  */
+  int id_usuario;
+  int id_midia;
   int favorito;
   float avaliacao_usuario;
   struct MidiaConsumida *prox;
